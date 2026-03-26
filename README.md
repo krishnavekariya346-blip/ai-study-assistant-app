@@ -267,7 +267,7 @@ Replace it with your own Gemini API key.
 
 ### AI Summary
 ![Summary](./screenshots/summary_AIEdu.png)
-![Summary](./screenshots/summary_CS.png)
+![Summary](./screenshots/summary_CS2.png)
 ![Summary](./screenshots/summary_TM2.png)
 
 ### History
