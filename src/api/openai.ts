@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 
-const GEMINI_API_KEY = 'AIzaSyCwQe3M0fo763jNAgY2GG9vAEQx911z0Ig'; 
+const GEMINI_API_KEY = 'YOUR_API_KEY'; 
 
 
 const API_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
